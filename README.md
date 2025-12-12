@@ -22,9 +22,6 @@ O desafio inclui:
 
 ## 📐 Diagrama UML
 
-Diagrama construído na sintaxe **Mermaid**, compatível com Markdown e GitHub:
-
-```mermaid
 classDiagram
     direction LR
 
